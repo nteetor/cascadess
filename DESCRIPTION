@@ -28,6 +28,7 @@ Imports:
     rlang,
     utils
 Suggests:
+    bslib,
     cli,
     rmarkdown,
     shiny,
